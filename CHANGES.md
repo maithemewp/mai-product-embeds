@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 (12/7/26)
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 0.1.4 (5/27/26)
 * Changed: Updated blocks to Block API v3 for WP 6.9 compatibility.
 

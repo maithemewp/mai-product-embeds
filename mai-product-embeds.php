@@ -4,7 +4,8 @@
  * Plugin Name:     Mai Product Embeds
  * Plugin URI:      https://bizbudding.com
  * Description:     Easily embed Amazon (and more) products into your posts with Mai Post Grid.
- * Version:         0.1.4
+ * Version:         0.1.5
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Product_Embeds_Plugin Class.
@@ -92,7 +93,7 @@ final class Mai_Product_Embeds_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_PRODUCT_EMBEDS_VERSION' ) ) {
-			define( 'MAI_PRODUCT_EMBEDS_VERSION', '0.1.4' );
+			define( 'MAI_PRODUCT_EMBEDS_VERSION', '0.1.5' );
 		}
 
 		// Plugin Folder Path.
@@ -155,7 +156,7 @@ final class Mai_Product_Embeds_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 
