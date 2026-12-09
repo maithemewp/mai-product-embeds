@@ -1,0 +1,31 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/product-embed/block.php
+
+		-
+			message: '#^Undefined variable\: \$post$#'
+			identifier: variable.undefined
+			count: 1
+			path: blocks/product-embed/block.php
+
+		-
+			message: '#^Constant MAI_PRODUCT_EMBEDS_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-product-embeds.php
+
+		-
+			message: '#^Parameter \#3 \$args of function register_taxonomy expects array\{labels\?\: array\<string\>, description\?\: string, public\?\: bool, publicly_queryable\?\: bool, hierarchical\?\: bool, show_ui\?\: bool, show_in_menu\?\: bool, show_in_nav_menus\?\: bool, \.\.\.\}, array\{hierarchical\: true, labels\: array\{name\: string, singular_name\: string, menu_name\: string, all_items\: string, parent_item\: string, parent_item_colon\: string, new_item_name\: string, add_new_item\: string, \.\.\.\}, meta_box_cb\: null, public\: false, show_admin_column\: true, show_in_nav_menus\: false, show_in_rest\: true, show_in_quick_edit\: true, \.\.\.\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-product-embeds.php
+
+		-
+			message: '#^Static property Mai_Product_Embeds_Plugin\:\:\$instance \(Mai_Product_Embeds_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-product-embeds.php
